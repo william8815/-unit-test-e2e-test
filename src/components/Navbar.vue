@@ -1,0 +1,20 @@
+<!-- Nav.vue -->
+<script setup>
+import { ref } from 'vue'
+
+// v-if
+const admin = ref(false)
+
+// v-show
+const shouldShowDropdown = ref(false)
+</script>
+
+<template>
+  <nav>
+    <a id="profile" href="/profile">My Profile</a>
+    <a v-if="admin" id="admin" href="/admin">Admin</a>
+    <ul v-show="shouldShowDropdown" id="user-dropdown">
+      <!-- dropdown content -->
+    </ul>
+  </nav>
+</template>

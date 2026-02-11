@@ -1,0 +1,12 @@
+/**
+ * @param {Array} array 
+ * @param {Number} size 
+ * @returns {Array}
+ */
+export function chunk(array, size) {
+  const result = []
+  for (let i = 0; i < array.length; i+=size) {
+    result.push(array.slice(i, i + size))
+  }
+  return result
+}
